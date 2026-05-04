@@ -1,0 +1,15 @@
+{
+  "name": "waterfall-lib",
+  "version": "1.0.0",
+  "description": "A lightweight, failover-based LLM request orchestrator. It sequentially attempts requests across multiple AI providers, automatically skipping those that fail or are rate-limited, until the first success.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
